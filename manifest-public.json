@@ -1,0 +1,1 @@
+{"schemaVersion": "1.6", "key": "r4-public-review-test", "name": "R4 Public Review Test", "baseUrl": "https://monkira99.github.io/h6-addon-poc/", "minimalSubscriptionPlan": "FREE", "description": "public review flow test", "components": [{"type": "sidebar", "label": "R4 Pub", "accessLevel": "EVERYONE", "path": "index.html"}], "scopes": ["PROJECT_READ"]}
