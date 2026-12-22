@@ -1,0 +1,1 @@
+{"schemaVersion": "1.6", "key": "h6-redirect-poc-e", "name": "H6 Redirect PoC", "baseUrl": "https://monkira99.github.io/h6-addon-poc/", "minimalSubscriptionPlan": "FREE", "description": "in-scope security research private addon", "components": [{"type": "sidebar", "label": "H6 PoC", "accessLevel": "EVERYONE", "path": "index.html"}], "scopes": ["PROJECT_READ"]}
